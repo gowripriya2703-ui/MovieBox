@@ -1,0 +1,269 @@
+/* Global */
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --bg: #0f0f10;
+    --bg-soft: #141416;
+    --card: #1b1c20;
+    --text: #f4f5f6;
+    --muted: #a9abb3;
+    --gold: #f5c518;
+    --accent: #3a86ff;
+    --danger: #e03131;
+    --shadow: 0 10px 30px rgba(0, 0, 0, .35);
+}
+
+html,
+body,
+#root {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Inter", system-ui, -apple-system, Segoe UI, Roboto, Arial;
+}
+
+/* Auth */
+.auth-bg {
+    position: relative;
+    min-height: 100vh;
+    background: radial-gradient(1200px 600px at 80% 20%, rgba(245, 197, 24, 0.12), transparent 60%),
+        radial-gradient(1200px 600px at 10% 80%, rgba(58, 134, 255, 0.12), transparent 60%),
+        linear-gradient(180deg, #0f0f10 0%, #0a0a0b 100%);
+}
+
+.auth-overlay {
+    position: absolute;
+    inset: 0;
+    background: url('') center/cover no-repeat;
+    opacity: .1;
+}
+
+.auth-container {
+    position: relative;
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+    padding: 24px;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 380px;
+    background: var(--card);
+    padding: 28px;
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    border: 1px solid #26272b;
+}
+
+.brand {
+    margin: 0 0 8px;
+    font-weight: 800;
+    letter-spacing: .3px;
+}
+
+h2 {
+    margin: 4px 0 18px;
+    font-weight: 600;
+    color: #e9eaee;
+}
+
+.input,
+.textarea {
+    width: 100%;
+    background: #141416;
+    color: var(--text);
+    border: 1px solid #2a2b30;
+    border-radius: 10px;
+    padding: 12px 14px;
+    outline: none;
+    transition: border .2s ease;
+}
+
+.input:focus,
+.textarea:focus {
+    border-color: var(--accent);
+}
+
+.btn-primary,
+.btn-secondary,
+.btn-outline,
+.btn-danger {
+    padding: 10px 14px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    color: #0b0b0d;
+    font-weight: 700;
+    letter-spacing: .2px;
+    transition: transform .05s ease, filter .2s ease;
+}
+
+.btn-primary {
+    background: var(--gold);
+    color: #0b0b0d;
+}
+
+.btn-secondary {
+    background: #2b2d33;
+    color: #f4f5f6;
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--text);
+    border: 1px solid #2a2b30;
+}
+
+.btn-danger {
+    background: var(--danger);
+    color: #fff;
+}
+
+.btn-primary:hover {
+    filter: brightness(1.05);
+}
+
+.btn-secondary:hover,
+.btn-outline:hover,
+.btn-danger:hover {
+    filter: brightness(1.1);
+}
+
+.btn-primary:active,
+.btn-secondary:active,
+.btn-outline:active,
+.btn-danger:active {
+    transform: translateY(1px);
+}
+
+.switch {
+    margin-top: 14px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.link {
+    color: var(--gold);
+    cursor: pointer;
+}
+
+.error {
+    background: #2a0e0e;
+    color: #f0b1b1;
+    border: 1px solid #612929;
+    padding: 10px 12px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+/* Movies page */
+.page {
+    min-height: 100vh;
+}
+
+.topbar {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 20px;
+    background: rgba(20, 20, 22, .75);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid #26272b;
+}
+
+.content {
+    max-width: 980px;
+    margin: 24px auto;
+    padding: 0 16px 48px;
+}
+
+.add-card {
+    background: var(--card);
+    border: 1px solid #26272b;
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    padding: 20px;
+    margin-bottom: 24px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+}
+
+.textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+.rating-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--muted);
+}
+
+.actions {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.list {
+    display: grid;
+    gap: 16px;
+}
+
+.card {
+    background: var(--card);
+    border: 1px solid #26272b;
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    padding: 18px;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    gap: 8px;
+}
+
+.title {
+    margin: 0 0 2px;
+}
+
+.meta {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.plot {
+    color: #d9dadd;
+    line-height: 1.5;
+}
+
+.card-actions {
+    margin-top: 12px;
+    display: flex;
+    gap: 10px;
+}
+
+.summary {
+    margin-top: 10px;
+    background: #15161a;
+    border: 1px solid #2a2b30;
+    border-radius: 12px;
+    padding: 12px;
+    color: #f0f1f4;
+}
