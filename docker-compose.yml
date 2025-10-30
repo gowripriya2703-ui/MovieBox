@@ -18,7 +18,7 @@ services:
       DB_PASS: password
       DB_NAME: imdb_clone
       JWT_SECRET: supersecret
-      GEMINI_API_KEY: your_gemini_key
+      GEMINI_API_KEY: AIzaSyAuBDFWQtZtzK-NOQaPYCCxLP13-inD6as
     ports:
       - "5000:5000"
     depends_on:
