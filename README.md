@@ -24,3 +24,10 @@ The app allows users to **register/login**, manage their own movie list, rate mo
 **Database:** PostgreSQL  
 **AI Integration:** Google Gemini Flash API  
 **Containerization:** Docker & Docker Compose  
+
+## Demo
+https://github.com/user-attachments/assets/86ff29e8-1181-4b1f-ac8e-4823d8464d73
+
+## Docker Dashboard
+<img width="1429" height="962" alt="Screenshot 2025-10-30 at 7 22 16 PM" src="https://github.com/user-attachments/assets/f61bdb2b-a1bd-4857-98fd-aa0b4fe418ae" />
+<img width="1434" height="963" alt="Screenshot 2025-10-30 at 7 22 01 PM" src="https://github.com/user-attachments/assets/bdb846fd-afbf-4a0e-b5d9-8b470ff14b01" />
